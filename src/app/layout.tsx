@@ -7,6 +7,9 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en">
+      <head>
+        <script async data-goatcounter="https://edwinlec-pages.goatcounter.com/count" data-goatcounter-settings={"{\"path\":\"/Mouse_Sens_Calculator/\",\"referrer\":\"direct\"}"} src="https://gc.zgo.at/count.js" referrerPolicy="no-referrer" />
+      </head>
       <body>{children}</body>
     </html>
   );
